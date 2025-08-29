@@ -1,0 +1,237 @@
+{
+  "users": [
+    {
+      "id": 1629784800000,
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2021-08-24T10:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1629784801000,
+      "name": "غسيل خارجي عادي",
+      "price": 15,
+      "quantity": 999,
+      "barcode": "WASH001",
+      "category": "غسيل",
+      "description": "غسيل خارجي للسيارة بالماء والصابون",
+      "createdAt": "2021-08-24T10:00:01.000Z"
+    },
+    {
+      "id": 1629784802000,
+      "name": "غسيل شامل",
+      "price": 35,
+      "quantity": 999,
+      "barcode": "WASH002",
+      "category": "غسيل",
+      "description": "غسيل خارجي وداخلي شامل",
+      "createdAt": "2021-08-24T10:00:02.000Z"
+    },
+    {
+      "id": 1629784803000,
+      "name": "تلميع وتلماع",
+      "price": 50,
+      "quantity": 999,
+      "barcode": "WASH003",
+      "category": "تلميع",
+      "description": "تلميع وتلماع السيارة بالكامل",
+      "createdAt": "2021-08-24T10:00:03.000Z"
+    },
+    {
+      "id": 1629784804000,
+      "name": "غسيل محرك",
+      "price": 25,
+      "quantity": 999,
+      "barcode": "WASH004",
+      "category": "غسيل",
+      "description": "غسيل وتنظيف محرك السيارة",
+      "createdAt": "2021-08-24T10:00:04.000Z"
+    },
+    {
+      "id": 1629784805000,
+      "name": "تنظيف داخلي",
+      "price": 20,
+      "quantity": 999,
+      "barcode": "WASH005",
+      "category": "تنظيف",
+      "description": "تنظيف داخلي شامل للسيارة",
+      "createdAt": "2021-08-24T10:00:05.000Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1629784806000,
+      "name": "أحمد محمد",
+      "phone": "0501234567",
+      "address": "الرياض، المملكة العربية السعودية",
+      "points": 25,
+      "totalPurchases": 875,
+      "visitCount": 15,
+      "preferredServices": ["غسيل شامل", "تلميع وتلماع"],
+      "lastVisit": "2024-01-15",
+      "createdAt": "2021-08-24T10:00:06.000Z"
+    },
+    {
+      "id": 1629784807000,
+      "name": "سارة عبدالله",
+      "phone": "0557654321",
+      "address": "جدة، المملكة العربية السعودية",
+      "points": 18,
+      "totalPurchases": 540,
+      "visitCount": 12,
+      "preferredServices": ["غسيل خارجي عادي", "تنظيف داخلي"],
+      "lastVisit": "2024-01-10",
+      "createdAt": "2021-08-24T10:00:07.000Z"
+    },
+    {
+      "id": 1629784808000,
+      "name": "خالد العتيبي",
+      "phone": "0569876543",
+      "address": "الدمام، المملكة العربية السعودية",
+      "points": 35,
+      "totalPurchases": 1225,
+      "visitCount": 22,
+      "preferredServices": ["غسيل شامل", "غسيل محرك"],
+      "lastVisit": "2024-01-12",
+      "createdAt": "2021-08-24T10:00:08.000Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1629784809000,
+      "invoiceNumber": "WASH-20240115-0001",
+      "customerName": "أحمد محمد",
+      "customerPhone": "0501234567",
+      "customerId": 1629784806000,
+      "carModel": "تويوتا كامري",
+      "carPlate": "ABC 123",
+      "date": "2024-01-15",
+      "paymentMethod": "cash",
+      "total": 55,
+      "subtotal": 47.83,
+      "tax": 7.17,
+      "services": ["غسيل شامل", "توصيل"],
+      "delivery": true,
+      "packaging": false,
+      "status": "مكتملة",
+      "createdAt": "2024-01-15T10:00:09.000Z"
+    },
+    {
+      "id": 1629784810000,
+      "invoiceNumber": "WASH-20240110-0002",
+      "customerName": "سارة عبدالله",
+      "customerPhone": "0557654321",
+      "customerId": 1629784807000,
+      "carModel": "هوندا سيفيك",
+      "carPlate": "XYZ 456",
+      "date": "2024-01-10",
+      "paymentMethod": "card",
+      "total": 40,
+      "subtotal": 34.78,
+      "tax": 5.22,
+      "services": ["غسيل خارجي عادي", "تنظيف داخلي"],
+      "delivery": false,
+      "packaging": true,
+      "status": "مكتملة",
+      "createdAt": "2024-01-10T14:30:10.000Z"
+    }
+  ],
+  "invoiceItems": [
+    {
+      "id": 1629784811000,
+      "invoiceId": 1629784809000,
+      "productName": "غسيل شامل",
+      "price": 35,
+      "quantity": 1,
+      "total": 35
+    },
+    {
+      "id": 1629784812000,
+      "invoiceId": 1629784809000,
+      "productName": "توصيل",
+      "price": 5,
+      "quantity": 1,
+      "total": 5
+    },
+    {
+      "id": 1629784813000,
+      "invoiceId": 1629784809000,
+      "productName": "تلميع وتلماع",
+      "price": 50,
+      "quantity": 1,
+      "total": 50
+    },
+    {
+      "id": 1629784814000,
+      "invoiceId": 1629784810000,
+      "productName": "غسيل خارجي عادي",
+      "price": 15,
+      "quantity": 1,
+      "total": 15
+    },
+    {
+      "id": 1629784815000,
+      "invoiceId": 1629784810000,
+      "productName": "تنظيف داخلي",
+      "price": 20,
+      "quantity": 1,
+      "total": 20
+    },
+    {
+      "id": 1629784816000,
+      "invoiceId": 1629784810000,
+      "productName": "تكييس",
+      "price": 5,
+      "quantity": 1,
+      "total": 5
+    }
+  ],
+  "appSettings": {
+    "companyName": "مغسلة موتر سبا",
+    "logo": null,
+    "background": null,
+    "whatsapp": "https://wa.me/966501234567",
+    "instagram": "https://instagram.com/motorsspa",
+    "deliveryFee": 5,
+    "packagingFee": 5,
+    "taxRate": 15,
+    "workingHours": {
+      "start": "08:00",
+      "end": "20:00"
+    },
+    "services": [
+      {
+        "id": "wash_basic",
+        "name": "غسيل خارجي عادي",
+        "price": 15,
+        "duration": 30
+      },
+      {
+        "id": "wash_full",
+        "name": "غسيل شامل",
+        "price": 35,
+        "duration": 60
+      },
+      {
+        "id": "polish",
+        "name": "تلميع وتلماع",
+        "price": 50,
+        "duration": 90
+      },
+      {
+        "id": "engine_wash",
+        "name": "غسيل محرك",
+        "price": 25,
+        "duration": 45
+      },
+      {
+        "id": "interior_clean",
+        "name": "تنظيف داخلي",
+        "price": 20,
+        "duration": 40
+      }
+    ]
+  }
+}
